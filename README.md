@@ -8,7 +8,7 @@ publicadas as versões compiladas, na forma de *release*.
 
 ## Baixar a versão mais recente
 
-[⬇ Baixar PDV-windows-x64.zip](https://github.com/divulgueregional/pdv-windows/releases/latest/download/PDV-windows-x64.zip)
+[⬇ Baixar PDV-windows-x64.zip](https://github.com/Roseno/pdv-windows/releases/latest/download/PDV-windows-x64.zip)
 
 O link acima é fixo e sempre aponta para a versão atual.
 
